@@ -1,0 +1,16 @@
+{
+  "name": "even-odd-aman",
+  "version": "1.0.0",
+  "description": "check for even odd number",
+  "keywords": [
+    "even",
+    "odd"
+  ],
+  "license": " Apache-2.0",
+  "author": "aman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  }
+}
