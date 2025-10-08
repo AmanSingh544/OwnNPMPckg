@@ -9,7 +9,7 @@
   "license": " Apache-2.0",
   "author": "aman",
   "type": "module",
-  "main": "index.js",
+  "main": "index.ts",
   "scripts": {
     "test": "npm run test"
   }
